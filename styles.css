@@ -227,6 +227,8 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .stage-inner { position: relative; }
 .stage .pair { display: flex; justify-content: center; align-items: flex-end; gap: clamp(14px, 3vw, 34px); }
 .stage .pair .phone { width: min(46%, 250px); }
+.stage .trio { display: flex; justify-content: center; align-items: flex-end; gap: clamp(8px, 2vw, 22px); }
+.stage .trio .phone { width: min(31%, 200px); }
 .stage .solo { display: flex; justify-content: center; }
 .stage .solo .phone { width: min(62%, 270px); }
 .stage .combo { position: relative; padding: 0 clamp(26px, 6vw, 70px) clamp(18px, 3vw, 34px) 0; }
