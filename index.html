@@ -43,24 +43,63 @@
       </nav>
     </div>
 
-    <div class="hero-copy">
-      <h1>I take the repetitive work off your business.</h1>
-      <p class="hero-sub">I'm Owen. I build AI automations and small custom apps that handle the reports, follow-ups and data entry you do by hand every week. Everything below is something I built and use.</p>
-      <div class="cta">
-        <a class="btn btn-sun" href="#contact">Book a free 30 minute call</a>
-        <a class="btn btn-ghost" href="#work">See the work</a>
+    <div class="hero-grid">
+      <div class="hero-head">
+        <h1>Your weekly busywork can run itself.</h1>
+        <p class="hero-sub">I'm Owen Hall. I build the automations, dashboards and small apps that do your reports, follow-ups and data entry for you.</p>
       </div>
-      <ul class="facts">
-        <li>Finance background</li>
-        <li>I use what I build every day</li>
-        <li>You approve before anything is sent</li>
-      </ul>
+
+      <!-- The page as written shows the finished frame. script.js replays it as a loop unless the visitor asked for less motion. -->
+      <figure class="auto" id="auto" aria-label="Example of an automation running: scattered files and messages come in, and a finished weekly report comes out. Sample numbers.">
+        <div class="auto-bar">
+          <span class="auto-dot" aria-hidden="true"></span>
+          <span class="auto-title" id="auto-title">Weekly sales report</span>
+          <span class="auto-state" id="auto-state">Done</span>
+          <span class="auto-tag">Example</span>
+        </div>
+        <div class="auto-body" aria-hidden="true">
+          <div class="auto-zone">
+            <p class="auto-label">What comes in</p>
+            <ul class="auto-in">
+              <li class="on" style="--r:-2.5deg">Sales spreadsheet</li>
+              <li class="on" style="--r:2deg">17 emails</li>
+              <li class="on" style="--r:1.5deg">Voice note</li>
+              <li class="on" style="--r:-1.8deg">Receipt photos</li>
+            </ul>
+            <div class="auto-toast on">
+              <span class="tick"></span>
+              <span><b>Report in your inbox</b><small>Monday 7:00 AM, before you got in</small></span>
+            </div>
+          </div>
+          <p class="auto-label">What you get</p>
+          <ol class="auto-rows">
+            <li class="on"><span class="l">Jobs finished</span><span class="v">42</span><i><b style="width:84%"></b></i></li>
+            <li class="on"><span class="l">Quotes sent</span><span class="v">17</span><i><b style="width:46%"></b></i></li>
+            <li class="on"><span class="l">New customers</span><span class="v">9</span><i><b style="width:30%"></b></i></li>
+            <li class="on"><span class="l">Unpaid invoices</span><span class="v">4</span><i><b style="width:16%"></b></i></li>
+          </ol>
+        </div>
+      </figure>
+
+      <div class="hero-act">
+        <div class="cta">
+          <a class="btn btn-sun" href="mailto:owen02hall@gmail.com?subject=Automating%20my%20business">Email Owen</a>
+          <a class="btn btn-ghost" href="#work">See the builds</a>
+        </div>
+        <ul class="proof">
+          <li class="count"><b>12</b> builds on this page</li>
+          <li>Reports</li>
+          <li>Dashboards</li>
+          <li>Web apps</li>
+          <li>AI workflows</li>
+        </ul>
+      </div>
     </div>
 
     <div class="hero-stage">
       <div class="browser">
         <div class="browser-bar"><i></i><i></i><i></i><span>Command center</span></div>
-        <img src="img/atlas-desktop.webp" width="1800" height="1125" alt="A command center app on a computer: today's to-dos on the left, a queue of drafts from AI helpers waiting for Approve in the middle, and the day's schedule on the right. Sample data." fetchpriority="high">
+        <img src="img/atlas-desktop.webp" width="1800" height="1125" alt="A command center app on a computer: today's to-dos on the left, a queue of drafts from AI helpers waiting for Approve in the middle, and the day's schedule on the right. Sample data." loading="lazy">
       </div>
       <div class="phone">
         <img src="img/atlas-agents-phone.webp" width="780" height="1688" alt="The same app on a phone, showing a drafted reply with Approve, Deny and Redraft buttons. Sample data.">
