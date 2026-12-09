@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense upload tool: a demo by Owen Hall</title>
+<meta name="description" content="An example expense tool: load a card export, every line is sorted into a category and odd lines are flagged. Runs in your browser.">
+<meta name="theme-color" content="#2231dc">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="demo.css">
+<script>
+  try { var t = localStorage.getItem("oh-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the demo</a>
+<header class="hero demo-hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../">Owen Hall</a>
+      <nav aria-label="Site">
+        <a href="../#demos">All demos</a>
+        <a class="opt" href="../#work">Work</a>
+        <a href="../#contact">Contact</a>
+        <button class="theme" type="button" id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      </nav>
+    </div>
+    <h1>Drop in a card export. Get it sorted.</h1>
+    <p class="sub">Every line is put in an expense category, and the odd ones are flagged: duplicates, unusually large charges and anything it could not place.</p>
+    <span class="eg-tag">Example data. Every name and number is made up.</span>
+  </div>
+</header>
+
+<main id="main" class="wrap demo-main">
+  <section class="drop" id="drop">
+    <h2>Start with the sample file, or use your own CSV</h2>
+    <div class="cta">
+      <button class="btn btn-go" type="button" id="use-sample">Use the sample file</button>
+      <label class="btn btn-line" for="file">Choose a CSV</label>
+      <input type="file" id="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
+      <a href="#" id="get-sample" class="hint">Download the sample</a>
+    </div>
+    <p class="private">Your file is read by this page on your own device. It is never uploaded, saved or sent anywhere. You can also drag a file onto this box.</p>
+    <p class="err" id="err" role="alert" hidden></p>
+  </section>
+
+  <div class="results" id="results" hidden>
+    <section class="panel">
+      <h2 id="file-name">Sample card export</h2>
+      <p class="totals" id="totals" role="status" aria-live="polite"></p>
+      <ul class="cats" id="cats"></ul>
+    </section>
+    <section class="panel">
+      <h2>Every line, sorted</h2>
+      <div class="filters">
+        <button type="button" id="f-all" aria-pressed="true">All lines</button>
+        <button type="button" id="f-flag" aria-pressed="false">Flagged only</button>
+        <button type="button" class="save" id="save">Download sorted CSV</button>
+      </div>
+      <div class="lines" id="lines"></div>
+    </section>
+  </div>
+  <p class="hint" style="margin-top:14px">How it sorts in this example: it looks for words in the description. A duplicate is the same date, description and amount twice. Unusually large means more than three times the usual charge in that category. Change any category by hand and the totals follow.</p>
+
+  <section class="demo-next">
+    <h2>Want one like this for your business?</h2>
+    <p>Tell me which cards and which categories you use. I can build this around your own chart of accounts, with the rules you already apply by hand.</p>
+    <div class="cta">
+      <a class="btn btn-go" href="mailto:owen02hall@gmail.com?subject=Automating%20my%20business">Email Owen</a>
+      <a class="btn btn-line" href="../#how">How it works</a>
+    </div>
+    <nav class="others" aria-label="Other demos"><a href="staffing.html">Staffing check</a><a href="report-puller.html">Report puller</a><a href="payroll.html">Payroll roll-up</a></nav>
+  </section>
+</main>
+
+<footer class="demo-foot">
+  <div class="wrap">
+    <span>Owen Hall</span>
+    <span>This page uses no cookies and no tracking. Nothing you enter leaves your browser.</span>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+<script src="expenses.js"></script>
+</body>
+</html>

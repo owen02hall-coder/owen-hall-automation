@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payroll summary roll-up: a demo by Owen Hall</title>
+<meta name="description" content="An example payroll roll-up: several timesheets feed one summary, with overtime, missing punches and extra hours flagged.">
+<meta name="theme-color" content="#2231dc">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="demo.css">
+<script>
+  try { var t = localStorage.getItem("oh-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the demo</a>
+<header class="hero demo-hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../">Owen Hall</a>
+      <nav aria-label="Site">
+        <a href="../#demos">All demos</a>
+        <a class="opt" href="../#work">Work</a>
+        <a href="../#contact">Contact</a>
+        <button class="theme" type="button" id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      </nav>
+    </div>
+    <h1>Six timesheets in, one payroll summary out</h1>
+    <p class="sub">Each person keeps a simple timesheet. The summary adds them up on its own and flags what needs a look before payroll runs. Change a punch to see it update.</p>
+    <span class="eg-tag">Example data. Every name and number is made up.</span>
+  </div>
+</header>
+
+<main id="main" class="wrap demo-main">
+  <div class="roll">
+    <section class="panel">
+      <h2>Master summary</h2>
+      <p class="hint" style="margin-top:6px" id="sum-line" role="status" aria-live="polite"></p>
+      <table class="sum">
+        <thead><tr><th scope="col">Employee</th><th scope="col" class="opt">Scheduled</th><th scope="col" class="opt">Regular</th><th scope="col">Overtime</th><th scope="col">Total</th><th scope="col">To review</th></tr></thead>
+        <tbody id="sum-body"></tbody>
+        <tfoot id="sum-foot"></tfoot>
+      </table>
+    </section>
+    <section class="panel">
+      <h2>Timesheets</h2>
+      <p class="hint" style="margin-top:6px">Pick a person, then change or clear a time.</p>
+      <div class="tabs" id="tabs"></div>
+      <div class="days" id="days"></div>
+      <p class="sheet-line" id="sheet-line"></p>
+      <p style="margin-top:12px"><button type="button" class="btn btn-line" id="reset" style="padding:7px 13px;font-size:14px">Reset the example</button></p>
+    </section>
+  </div>
+  <p class="hint" style="margin-top:14px">Rules in this example: overtime is anything past 40 hours in the week. A day with a clock-in and no clock-out is a missing punch and counts as zero until fixed. More than 2 hours past the schedule is flagged.</p>
+
+  <section class="demo-next">
+    <h2>Want one like this for your business?</h2>
+    <p>Tell me how timesheets reach you today: paper, a spreadsheet, texts or an app. I can roll them into one summary with your own rules for what gets flagged.</p>
+    <div class="cta">
+      <a class="btn btn-go" href="mailto:owen02hall@gmail.com?subject=Automating%20my%20business">Email Owen</a>
+      <a class="btn btn-line" href="../#how">How it works</a>
+    </div>
+    <nav class="others" aria-label="Other demos"><a href="staffing.html">Staffing check</a><a href="report-puller.html">Report puller</a><a href="expenses.html">Expense upload tool</a></nav>
+  </section>
+</main>
+
+<footer class="demo-foot">
+  <div class="wrap">
+    <span>Owen Hall</span>
+    <span>This page uses no cookies and no tracking. Nothing you enter leaves your browser.</span>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+<script src="payroll.js"></script>
+</body>
+</html>

@@ -404,3 +404,47 @@ a { color: var(--accent); text-underline-offset: 3px; }
 #copied { min-height: 1.5em; margin-top: 12px; font-size: 15px; color: var(--on-blue-muted); }
 footer { background: var(--blue-deep); color: var(--on-blue-muted); font-size: 14px; }
 footer .wrap { padding-top: 22px; padding-bottom: 30px; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; }
+
+/* Business automations: four links to working demos, each with a small picture of what it does */
+.demos { margin-top: clamp(28px, 4vw, 52px); display: grid; gap: 14px; }
+.demos > li { display: grid; min-width: 0; }
+.demo {
+  display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 0; text-decoration: none; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.demo:hover { border-color: var(--accent); transform: translateY(-2px); }
+.demo-fig { background: var(--stage); display: grid; align-content: center; gap: 9px; padding: 14px 12px; }
+.demo-text { display: grid; gap: 6px; padding: 16px 16px 16px; align-content: start; }
+.demo-text strong { font: 680 23px/1.08 var(--display); font-stretch: 86%; letter-spacing: -0.015em; }
+.demo-text span { color: var(--muted); font-size: 15.5px; line-height: 1.45; }
+.demo-text em { font-style: normal; font-weight: 600; font-size: 15px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; margin-top: 4px; }
+.demos-note { margin-top: 16px; font-size: 14.5px; color: var(--muted); }
+.mini-track { display: block; height: 8px; border-radius: 8px; background: var(--surface); position: relative; }
+.mini-track i { position: absolute; top: 0; bottom: 0; background: var(--ok-soft); border-left: 1.5px solid var(--ok); border-right: 1.5px solid var(--ok); }
+.mini-track b { position: absolute; top: -3px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--ok); border: 2px solid var(--surface); }
+.mini-track b.hot { background: var(--warn); }
+.mini-track b.cold { background: var(--accent); }
+.mini-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.mini-grid i { aspect-ratio: 1; border-radius: 3px; background: var(--surface); }
+.mini-grid i.on { background: var(--accent); }
+.mini-grid i.now { background: var(--sun); }
+.mini-rows { display: grid; gap: 6px; }
+.mini-rows > span { display: flex; align-items: center; gap: 5px; background: var(--surface); border-radius: 5px; padding: 4px 5px; min-width: 0; }
+.mini-rows i { display: block; height: 4px; border-radius: 4px; background: var(--line); flex: none; max-width: 34%; }
+.mini-rows b { margin-left: auto; font: 600 9px/1.2 var(--body); padding: 2px 5px; border-radius: 99px; background: var(--warn-soft); color: var(--warn); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-rows b.ok { background: var(--ok-soft); color: var(--ok); }
+.mini-rows b.cat { background: var(--note-soft); color: var(--note); }
+@media (min-width: 720px) {
+  .demos { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .demo { grid-template-columns: 150px minmax(0, 1fr); }
+  .demo-text { padding: 22px; }
+}
+@media (min-width: 1100px) {
+  .demos { grid-template-columns: repeat(4, 1fr); }
+  .demo { grid-template-columns: 1fr; grid-template-rows: 150px 1fr; }
+  .demo-fig { padding: 20px 26px; gap: 13px; }
+  .mini-grid { gap: 6px; max-width: 190px; width: 100%; justify-self: center; }
+  .mini-rows b { font-size: 11px; padding: 3px 8px; }
+  .mini-rows > span { padding: 6px 8px; }
+}

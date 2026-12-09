@@ -33,6 +33,7 @@
     <div class="top">
       <a class="brand" href="#top" id="top">Owen Hall</a>
       <nav aria-label="Sections">
+        <a href="#demos">Demos</a>
         <a class="opt" href="#automate">What I automate</a>
         <a href="#work">Work</a>
         <a class="opt" href="#how">How it works</a>
@@ -87,7 +88,7 @@
           <a class="btn btn-ghost" href="#work">See the builds</a>
         </div>
         <ul class="proof">
-          <li class="count"><b>12</b> builds on this page</li>
+          <li class="count"><b>12</b> builds and <b>4</b> demos you can try on this page</li>
           <li>Reports</li>
           <li>Dashboards</li>
           <li>Web apps</li>
@@ -110,7 +111,70 @@
 
 <main id="main">
 
-<section class="after-hero" id="automate">
+<section class="after-hero" id="demos">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Business automations you can try</h2>
+      <p class="lede">Four working examples of the kind of tool I build for a business with more than one location. Each takes under a minute, runs in your browser and uses example data.</p>
+    </div>
+    <ul class="demos">
+      <li>
+        <a class="demo" href="demos/staffing.html">
+          <span class="demo-fig" aria-hidden="true">
+            <span class="mini-track"><i style="left:44%;width:16%"></i><b style="left:51%"></b></span>
+            <span class="mini-track"><i style="left:44%;width:16%"></i><b class="hot" style="left:71%"></b></span>
+            <span class="mini-track"><i style="left:44%;width:16%"></i><b style="left:55%"></b></span>
+            <span class="mini-track"><i style="left:44%;width:16%"></i><b class="cold" style="left:33%"></b></span>
+          </span>
+          <span class="demo-text">
+            <strong>Staffing check</strong>
+            <span>Payroll as a share of collections for six locations, next to a benchmark you set. Each one is flagged with the hours to cut or add.</span>
+            <em>Open the staffing check</em>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="demo" href="demos/report-puller.html">
+          <span class="demo-fig" aria-hidden="true">
+            <span class="mini-grid"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="now"></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </span>
+          <span class="demo-text">
+            <strong>One-click report puller</strong>
+            <span>Watch a browser script click through a web portal and pull a month of reports into one spreadsheet.</span>
+            <em>Watch the report puller</em>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="demo" href="demos/payroll.html">
+          <span class="demo-fig" aria-hidden="true">
+            <span class="mini-rows"><span><i style="width:52%"></i><b class="ok">OK</b></span><span><i style="width:66%"></i><b>Overtime</b></span><span><i style="width:44%"></i><b>Missing punch</b></span><span><i style="width:58%"></i><b class="ok">OK</b></span></span>
+          </span>
+          <span class="demo-text">
+            <strong>Payroll summary roll-up</strong>
+            <span>Six timesheets feed one summary. Change a punch and see overtime, missing punches and extra hours get flagged.</span>
+            <em>Open the payroll roll-up</em>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="demo" href="demos/expenses.html">
+          <span class="demo-fig" aria-hidden="true">
+            <span class="mini-rows"><span><i style="width:48%"></i><b class="cat">Supplies</b></span><span><i style="width:60%"></i><b class="cat">Travel</b></span><span><i style="width:40%"></i><b>Duplicate</b></span><span><i style="width:54%"></i><b class="cat">Utilities</b></span></span>
+          </span>
+          <span class="demo-text">
+            <strong>Expense upload tool</strong>
+            <span>Drop in a card export, or use the sample. Every line gets a category and the odd ones are flagged. Nothing leaves your browser.</span>
+            <em>Open the expense tool</em>
+          </span>
+        </a>
+      </li>
+    </ul>
+    <p class="demos-note">These are rebuilt from scratch as examples. Every name and number in them is made up.</p>
+  </div>
+</section>
+
+<section class="section" id="automate">
   <div class="wrap">
     <div class="section-head">
       <h2>Four kinds of work I can take over</h2>
@@ -314,45 +378,47 @@
       <article class="project">
         <div class="project-text">
           <span class="status">Live site</span>
-          <h4>A storefront for a handmade goods stand, run by the owner</h4>
+          <h4>By Ellington: a banner shop the owner runs herself</h4>
           <dl>
             <div><dt>The problem</dt><dd>A one-person market stand had no catalog, no way to take custom orders online, and no simple way to take card payments.</dd></div>
             <div><dt>What I built</dt><dd>A website with the season's designs, a photo gallery and a custom order form, plus a private admin page. The owner changes the words, photos, sizes and collections herself, with no code.</dd></div>
-            <div><dt>What it does now</dt><dd>Customers browse, send a custom request, and pay through Stripe payment links. Requests land in an inbox on the admin page. The admin page also makes printable QR codes for the stand.</dd></div>
+            <div><dt>What it does now</dt><dd>Customers browse and send a custom request. They pay at the stand, or by a Stripe payment link once the owner adds one. Requests land in an inbox on the admin page. The admin page also makes printable QR codes for the stand.</dd></div>
           </dl>
           <p class="tools"><b>Built with</b> HTML, CSS, JavaScript, Vercel functions, file storage, Stripe payment links and QR codes.</p>
+          <p class="live"><a class="btn btn-ink" href="https://banners-by-ellington.vercel.app" rel="noopener">Visit By Ellington</a><small>Opens the live store. No sign-in.</small></p>
         </div>
         <figure class="stage">
           <div class="browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span>Handmade goods storefront</span></div>
+            <div class="browser-bar"><i></i><i></i><i></i><span>By Ellington</span></div>
             <img src="img/store-desktop.webp" width="1600" height="1400" loading="lazy" alt="A storefront home page: the headline Simple banners, made by hand, a button to request a custom banner, and a row of this season's designs.">
           </div>
-          <figcaption class="cap"><span>Real screenshot, with the shop's name taken out</span></figcaption>
+          <figcaption class="cap"><span>Real screenshot of the store, taken with the shop's name left off.</span></figcaption>
         </figure>
       </article>
 
       <article class="project">
         <div class="project-text">
-          <span class="status draft">Draft, not launched</span>
-          <h4>A tour company website that turns visitors into inquiries</h4>
+          <span class="status draft">Live as a draft</span>
+          <h4>Zotti Adventures: a tour website that turns visitors into inquiries</h4>
           <dl>
             <div><dt>The problem</dt><dd>A mountain guide running tours had no website. Travelers could not see the trips, and booking meant finding a phone number.</dd></div>
             <div><dt>What I built</dt><dd>A fast, plain website with tour pages, filters by trip type, a photo gallery and an inquiry form. All the content sits in one file, so a tour can be added or changed without touching the design.</dd></div>
             <div><dt>What it does now</dt><dd>A visitor picks a tour, fills in dates and group size, and the site opens WhatsApp with the details already written, ready to send to the guide. It is a draft: the photos and prices on it are samples until the guide supplies his own.</dd></div>
           </dl>
           <p class="tools"><b>Built with</b> HTML, CSS and JavaScript, with no server needed, and WhatsApp links.</p>
+          <p class="live"><a class="btn btn-ink" href="https://zotti-adventures.vercel.app" rel="noopener">Visit Zotti Adventures</a><small>Opens the draft site. Photos and prices on it are samples.</small></p>
         </div>
         <figure class="stage">
           <div class="combo">
             <div class="browser">
-              <div class="browser-bar"><i></i><i></i><i></i><span>Tour company site, draft</span></div>
+              <div class="browser-bar"><i></i><i></i><i></i><span>Zotti Adventures, draft</span></div>
               <img src="img/tour-desktop.webp" width="1600" height="1000" loading="lazy" alt="A tour company home page with a desert photo, the headline Morocco, led by a guide from the mountains, and buttons to explore tours or plan a trip on WhatsApp.">
             </div>
             <div class="phone">
               <img src="img/tour-phone.webp" width="780" height="1688" loading="lazy" alt="The tour list on a phone, with filters for trip type, length and difficulty.">
             </div>
           </div>
-          <figcaption class="cap"><span>Real screenshots of the draft, with the company's name taken out. Photos are free-licence samples.</span></figcaption>
+          <figcaption class="cap"><span>Real screenshots of the draft, taken before the name went on. Photos are free-licence samples.</span></figcaption>
         </figure>
       </article>
 
@@ -413,7 +479,7 @@
 
       <article class="project">
         <div class="project-text">
-          <span class="status">Playable demo</span>
+          <span class="status">Working demo</span>
           <h4>A party game run from every guest's phone and the TV</h4>
           <dl>
             <div><dt>The problem</dt><dd>Boxed mystery games put one person in charge of reading rules aloud, and half the table never knows what to do next.</dd></div>
@@ -421,7 +487,6 @@
             <div><dt>What it does now</dt><dd>Runs a full evening for 4 to 12 players: briefings, timed rounds, clue scanning around the house, accusations and awards. New stories load as case packs. A demo mode walks through every screen on one device.</dd></div>
           </dl>
           <p class="tools"><b>Built with</b> TypeScript, Preact, Vercel functions, a small key-value database and QR scanning.</p>
-          <p class="live"><a class="btn btn-ink" href="https://casebook-alpha.vercel.app/demo" rel="noopener">See it live</a><small>Opens the demo walk-through. No sign-in.</small></p>
         </div>
         <figure class="stage">
           <div class="combo">
@@ -433,7 +498,7 @@
               <img src="img/mystery-phone.webp" width="572" height="1280" loading="lazy" alt="A player's phone during the game: this round's leads as a checklist, a timer and a Scan button for clues.">
             </div>
           </div>
-          <figcaption class="cap"><span>Real screenshots from the public demo. The story and players are made up.</span></figcaption>
+          <figcaption class="cap"><span>Real screenshots from the demo. The story and players are made up.</span></figcaption>
         </figure>
       </article>
 
@@ -464,16 +529,16 @@
 <section class="section" id="how">
   <div class="wrap">
     <div class="section-head">
-      <h2>Start small, with a price you know up front</h2>
+      <h2>A free 30-minute call, then a quote</h2>
     </div>
     <ol class="steps">
       <li>
         <span class="n" aria-hidden="true">1</span>
-        <div><h3>A free 30 minute call</h3><p>You tell me what you do every week that you wish you never had to do again. I tell you plainly whether I can automate it.</p></div>
+        <div><h3>A free 30-minute call</h3><p>You tell me what you do every week that you wish you never had to do again. I tell you plainly whether I can automate it.</p></div>
       </li>
       <li>
         <span class="n" aria-hidden="true">2</span>
-        <div><h3>A fixed-price first build</h3><p>You get a written quote for one clear piece of work. I build it, you test it with your own tasks, and we adjust until it fits.</p></div>
+        <div><h3>A written quote</h3><p>After the call you get a quote for one clear piece of work. If you say yes, I build it, you test it with your own tasks, and we adjust until it fits.</p></div>
       </li>
       <li>
         <span class="n" aria-hidden="true">3</span>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-click report puller: a demo by Owen Hall</title>
+<meta name="description" content="An example walkthrough of a browser script that clicks through a web portal and pulls a month of reports into one spreadsheet.">
+<meta name="theme-color" content="#2231dc">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="demo.css">
+<script>
+  try { var t = localStorage.getItem("oh-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the demo</a>
+<header class="hero demo-hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../">Owen Hall</a>
+      <nav aria-label="Site">
+        <a href="../#demos">All demos</a>
+        <a class="opt" href="../#work">Work</a>
+        <a href="../#contact">Contact</a>
+        <button class="theme" type="button" id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      </nav>
+    </div>
+    <h1>A month of reports, pulled with one click</h1>
+    <p class="sub">Many web portals make you pick a location, pick a report and press Export, over and over. A small browser script can do the clicking and stack everything into one spreadsheet.</p>
+    <span class="eg-tag">Example data. Every name and number is made up.</span>
+  </div>
+</header>
+
+<main id="main" class="wrap demo-main">
+  <div class="pull">
+    <section class="panel">
+      <div class="runbar">
+        <button class="btn btn-go" type="button" id="run">Run the script</button>
+        <p class="count" role="status" aria-live="polite"><b id="done-n">0</b> of 36 reports pulled, <b id="clicks">0</b> clicks done for you</p>
+      </div>
+      <div class="browser portal" id="portal" style="margin-top:14px">
+        <div class="browser-bar"><i></i><i></i><i></i><span>Example reporting portal</span><em class="script-state" id="state" style="font-style:normal">Script ready</em></div>
+        <div class="portal-body">
+          <div class="portal-form" aria-hidden="true">
+            <div class="fake">Location<b id="f-loc">North</b></div>
+            <div class="fake">Report<b id="f-rep">Sales summary</b></div>
+            <div class="fake">Dates<b id="f-date">Last month</b></div>
+            <button class="export" id="f-exp" type="button" tabindex="-1">Export</button>
+          </div>
+          <div class="matrix" id="matrix" role="img" aria-label="Grid of 6 locations by 6 reports. A square fills in as each report is pulled."></div>
+          <p class="log" id="log" aria-hidden="true">Press Run the script to watch it work.</p>
+        </div>
+        <svg class="cursor" id="cursor" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 2l15 8-6.5 1.8L9.2 18z" fill="#0d1030" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>What you end up with</h2>
+      <p class="hint" style="margin-top:6px">One spreadsheet, one tab per report, every location stacked together.</p>
+      <ul class="sheet-tabs" id="tabs"></ul>
+      <div class="compare">
+        <div><span>By hand: <b>about 2 hours of clicking</b></span><i style="width:100%"></i></div>
+        <div class="after"><span>With the script: <b>about 1 minute</b></span><i></i></div>
+      </div>
+      <p class="hint" style="margin-top:12px">Example timing for 36 exports. The run on this page is sped up. A real script is written for one portal and only reads what you can already see when signed in.</p>
+    </section>
+  </div>
+
+  <section class="demo-next">
+    <h2>Want one like this for your business?</h2>
+    <p>Tell me which portal you pull reports from and how often. If the clicks are the same every time, a script can probably do them.</p>
+    <div class="cta">
+      <a class="btn btn-go" href="mailto:owen02hall@gmail.com?subject=Automating%20my%20business">Email Owen</a>
+      <a class="btn btn-line" href="../#how">How it works</a>
+    </div>
+    <nav class="others" aria-label="Other demos"><a href="staffing.html">Staffing check</a><a href="payroll.html">Payroll roll-up</a><a href="expenses.html">Expense upload tool</a></nav>
+  </section>
+</main>
+
+<footer class="demo-foot">
+  <div class="wrap">
+    <span>Owen Hall</span>
+    <span>This page uses no cookies and no tracking. Nothing you enter leaves your browser.</span>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+<script src="report-puller.js"></script>
+</body>
+</html>
